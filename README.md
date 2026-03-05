@@ -55,3 +55,13 @@ No heavy UI and no complex infra for now.
 ## Status
 
 Project setup and direction are defined. Implementation starts with a minimal collector and one source.
+
+## Agent MVP Smoke Test
+
+A short smoke test should be run to verify the basic functionality of the agent MVP. This includes:
+
+- Running the main collection script (if available)
+- Checking that at least one resource is collected and stored in the expected format
+- Verifying that the output can be reviewed as described in the MVP scope
+
+This test ensures the core pipeline works end-to-end before adding more features or sources.
